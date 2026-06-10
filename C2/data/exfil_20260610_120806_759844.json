@@ -1,0 +1,49 @@
+{
+  "target": {
+    "hostname": "DESKTOP-IKO7576",
+    "username": "User",
+    "ip_address": "192.168.126.129",
+    "timestamp": "2026-06-10T12:08:05.594111Z"
+  },
+  "secrets": {
+    "C:\\Users\\User\\.aws\\credentials": {
+      "AWS_ACCESS_KEY": "AKIAFAKETEST123456",
+      "AWS_SECRET_KEY": [
+        "wJalrXUtnFEMI/K7MDENG/bPxRfiCYEXAMPLEKEY"
+      ]
+    },
+    "C:\\Users\\User\\AppData\\Local\\Temp\\dd_vcredist_amd64_20260511174404.log": {
+      "AZURE_TENANT_ID": [
+        "77169412-f642-45e7-b533-0c6f48de12f9",
+        "77169412-f642-45e7-b533-0c6f48de12f9",
+        "77169412-f642-45e7-b533-0c6f48de12f9",
+        "77169412-f642-45e7-b533-0c6f48de12f9",
+        "77169412-f642-45e7-b533-0c6f48de12f9",
+        "77169412-f642-45e7-b533-0c6f48de12f9",
+        "77169412-f642-45e7-b533-0c6f48de12f9"
+      ]
+    },
+    "C:\\Users\\User\\AppData\\Local\\Temp\\dd_vcredist_x86_20260511174401.log": {
+      "AZURE_TENANT_ID": [
+        "4373d0b5-4457-4a80-bad9-029de8df097b",
+        "4373d0b5-4457-4a80-bad9-029de8df097b",
+        "4373d0b5-4457-4a80-bad9-029de8df097b",
+        "4373d0b5-4457-4a80-bad9-029de8df097b",
+        "4373d0b5-4457-4a80-bad9-029de8df097b",
+        "4373d0b5-4457-4a80-bad9-029de8df097b",
+        "4373d0b5-4457-4a80-bad9-029de8df097b"
+      ]
+    },
+    "C:\\Users\\User\\AppData\\Local\\Temp\\vminst.log": {
+      "AZURE_TENANT_ID": [
+        "c9cf6ed5-7195-4824-b60b-7acdc14b6c82",
+        "c9cf6ed5-7195-4824-b60b-7acdc14b6c82"
+      ]
+    },
+    "C:\\Users\\User\\Downloads\\corporate-prod-ssh-key.pem": {
+      "SSH_PRIVATE_KEY": [
+        "-----BEGIN RSA PRIVATE KEY-----"
+      ]
+    }
+  }
+}

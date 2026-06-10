@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>C2 Dashboard - Credential Harvester</title>
+    <style>
+        body { font-family: monospace; margin: 20px; background: #0a0e1a; color: #00ffcc; }
+        .entry { border: 1px solid #2a3a4a; margin: 20px 0; padding: 10px; background: #11161f; }
+        .timestamp { color: #ffaa66; }
+        pre { background: #000000aa; padding: 10px; overflow-x: auto; white-space: pre-wrap; word-wrap: break-word; }
+        h1 { color: #ffcc00; }
+    </style>
+</head>
+<body>
+    <h1>☠️ C2 Receiver - Exfiltrated Secrets</h1>
+    {% for entry in entries %}
+    <div class="entry">
+        <div class="timestamp">📅 {{ entry.timestamp }}</div>
+        <pre>{{ entry.data | tojson(indent=2) }}</pre>
+    </div>
+    {% else %}
+    <p>No exfiltrated data yet.</p>
+    {% endfor %}
+</body>
+</html>
